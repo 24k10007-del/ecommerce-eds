@@ -1,0 +1,44 @@
+{
+    "validation": "Temporal Consistency Validation",
+    "total_checks": 5,
+    "pass": 2,
+    "review": 3,
+    "total_orders": 99441,
+    "results": [
+        {
+            "check_name": "Purchase timestamp completeness",
+            "total_records": 99441,
+            "invalid_records": 0,
+            "status": "PASS",
+            "description": "Memeriksa kelengkapan waktu pembelian."
+        },
+        {
+            "check_name": "Approval before purchase",
+            "total_records": 99441,
+            "invalid_records": 0,
+            "status": "PASS",
+            "description": "Memeriksa apakah persetujuan terjadi sebelum pembelian."
+        },
+        {
+            "check_name": "Carrier date before purchase",
+            "total_records": 99441,
+            "invalid_records": 166,
+            "status": "REVIEW",
+            "description": "Memeriksa apakah tanggal penyerahan ke kurir mendahului pembelian."
+        },
+        {
+            "check_name": "Customer delivery before carrier handover",
+            "total_records": 99441,
+            "invalid_records": 23,
+            "status": "REVIEW",
+            "description": "Memeriksa urutan tanggal penyerahan kurir dan penerimaan pelanggan."
+        },
+        {
+            "check_name": "Delivered orders missing delivery timestamp",
+            "total_records": 96478,
+            "invalid_records": 8,
+            "status": "REVIEW",
+            "description": "Memeriksa kelengkapan tanggal penerimaan pada pesanan delivered."
+        }
+    ]
+}

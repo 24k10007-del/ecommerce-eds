@@ -1,0 +1,26 @@
+{
+    "project": "E-Commerce Analytics Platform",
+    "additional_sources": {
+        "EPE": {
+            "source_file": "data/silver/epe/epe_ecommerce_benchmarks.csv",
+            "loaded_records": 5,
+            "database_table": "ecommerce_market_benchmarks"
+        }
+    },
+    "customer_review_analysis": {
+        "source_file": "data/silver/olist/reviews.parquet",
+        "total_reviews": 99224,
+        "reviews_with_comments": 42687,
+        "reviews_without_comments": 56537,
+        "reviews_with_title": 11566,
+        "reviews_with_message": 40950,
+        "average_comment_length": 68.81,
+        "database_table": "gold_review_comment_analysis"
+    },
+    "notes": [
+        "EPE values are external market benchmarks, not Olist transaction values.",
+        "Comment analysis measures comment availability and length.",
+        "This process does not perform AI sentiment classification.",
+        "Original review records are preserved."
+    ]
+}

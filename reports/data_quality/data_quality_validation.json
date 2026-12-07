@@ -1,0 +1,146 @@
+[
+    {
+        "table": "customers",
+        "check": "Primary key",
+        "column": "customer_id",
+        "total_records": 99441,
+        "failed_records": 0,
+        "status": "PASS"
+    },
+    {
+        "table": "orders",
+        "check": "Primary key",
+        "column": "order_id",
+        "total_records": 99441,
+        "failed_records": 0,
+        "status": "PASS"
+    },
+    {
+        "table": "order_items",
+        "check": "Primary key",
+        "column": "order_id, order_item_id",
+        "total_records": 112650,
+        "failed_records": 0,
+        "status": "PASS"
+    },
+    {
+        "table": "payments",
+        "check": "Primary key",
+        "column": "order_id, payment_sequential",
+        "total_records": 103886,
+        "failed_records": 0,
+        "status": "PASS"
+    },
+    {
+        "table": "products",
+        "check": "Primary key",
+        "column": "product_id",
+        "total_records": 32951,
+        "failed_records": 0,
+        "status": "PASS"
+    },
+    {
+        "table": "sellers",
+        "check": "Primary key",
+        "column": "seller_id",
+        "total_records": 3095,
+        "failed_records": 0,
+        "status": "PASS"
+    },
+    {
+        "table": "category_translation",
+        "check": "Primary key",
+        "column": "product_category_name",
+        "total_records": 71,
+        "failed_records": 0,
+        "status": "PASS"
+    },
+    {
+        "table": "orders",
+        "check": "Foreign key",
+        "column": "customer_id",
+        "total_records": 99441,
+        "failed_records": 0,
+        "status": "PASS"
+    },
+    {
+        "table": "order_items",
+        "check": "Foreign key",
+        "column": "order_id",
+        "total_records": 112650,
+        "failed_records": 0,
+        "status": "PASS"
+    },
+    {
+        "table": "order_items",
+        "check": "Foreign key",
+        "column": "product_id",
+        "total_records": 112650,
+        "failed_records": 0,
+        "status": "PASS"
+    },
+    {
+        "table": "order_items",
+        "check": "Foreign key",
+        "column": "seller_id",
+        "total_records": 112650,
+        "failed_records": 0,
+        "status": "PASS"
+    },
+    {
+        "table": "payments",
+        "check": "Foreign key",
+        "column": "order_id",
+        "total_records": 103886,
+        "failed_records": 0,
+        "status": "PASS"
+    },
+    {
+        "table": "reviews",
+        "check": "Foreign key",
+        "column": "order_id",
+        "total_records": 99224,
+        "failed_records": 0,
+        "status": "PASS"
+    },
+    {
+        "table": "reviews",
+        "check": "Review score validity",
+        "column": "review_score",
+        "total_records": 99224,
+        "failed_records": 0,
+        "status": "PASS"
+    },
+    {
+        "table": "orders",
+        "check": "Order status validity",
+        "column": "order_status",
+        "total_records": 99441,
+        "failed_records": 0,
+        "status": "PASS"
+    },
+    {
+        "table": "order_items",
+        "check": "Price and freight validity",
+        "column": "price, freight_value",
+        "total_records": 112650,
+        "failed_records": 0,
+        "status": "PASS"
+    },
+    {
+        "table": "payments",
+        "check": "Negative payment value",
+        "column": "payment_value",
+        "total_records": 103886,
+        "failed_records": 0,
+        "status": "PASS"
+    },
+    {
+        "table": "payments",
+        "check": "Zero payment value anomaly",
+        "column": "payment_value",
+        "total_records": 103886,
+        "failed_records": 9,
+        "status": "REVIEW"
+    }
+]

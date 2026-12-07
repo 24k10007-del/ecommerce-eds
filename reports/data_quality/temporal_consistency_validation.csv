@@ -1,0 +1,6 @@
+check_name,total_records,invalid_records,status,description
+Purchase timestamp completeness,99441,0,PASS,Memeriksa kelengkapan waktu pembelian.
+Approval before purchase,99441,0,PASS,Memeriksa apakah persetujuan terjadi sebelum pembelian.
+Carrier date before purchase,99441,166,REVIEW,Memeriksa apakah tanggal penyerahan ke kurir mendahului pembelian.
+Customer delivery before carrier handover,99441,23,REVIEW,Memeriksa urutan tanggal penyerahan kurir dan penerimaan pelanggan.
+Delivered orders missing delivery timestamp,96478,8,REVIEW,Memeriksa kelengkapan tanggal penerimaan pada pesanan delivered.

@@ -1,0 +1,441 @@
+{
+    "validation": "Completeness",
+    "tables_processed": 8,
+    "total_columns_checked": 47,
+    "summary": [
+        {
+            "table": "category_translation",
+            "total_columns": 2,
+            "total_records": 71,
+            "total_missing": 0,
+            "average_completeness": 100.0
+        },
+        {
+            "table": "customers",
+            "total_columns": 5,
+            "total_records": 99441,
+            "total_missing": 0,
+            "average_completeness": 100.0
+        },
+        {
+            "table": "order_items",
+            "total_columns": 7,
+            "total_records": 112650,
+            "total_missing": 0,
+            "average_completeness": 100.0
+        },
+        {
+            "table": "orders",
+            "total_columns": 8,
+            "total_records": 99441,
+            "total_missing": 4908,
+            "average_completeness": 99.38
+        },
+        {
+            "table": "payments",
+            "total_columns": 5,
+            "total_records": 103886,
+            "total_missing": 0,
+            "average_completeness": 100.0
+        },
+        {
+            "table": "products",
+            "total_columns": 9,
+            "total_records": 32951,
+            "total_missing": 2448,
+            "average_completeness": 99.17
+        },
+        {
+            "table": "reviews",
+            "total_columns": 7,
+            "total_records": 99224,
+            "total_missing": 145903,
+            "average_completeness": 78.99
+        },
+        {
+            "table": "sellers",
+            "total_columns": 4,
+            "total_records": 3095,
+            "total_missing": 0,
+            "average_completeness": 100.0
+        }
+    ],
+    "details": [
+        {
+            "table": "customers",
+            "column": "customer_id",
+            "total_records": 99441,
+            "complete_records": 99441,
+            "missing_records": 0,
+            "completeness_percentage": 100.0
+        },
+        {
+            "table": "customers",
+            "column": "customer_unique_id",
+            "total_records": 99441,
+            "complete_records": 99441,
+            "missing_records": 0,
+            "completeness_percentage": 100.0
+        },
+        {
+            "table": "customers",
+            "column": "customer_zip_code_prefix",
+            "total_records": 99441,
+            "complete_records": 99441,
+            "missing_records": 0,
+            "completeness_percentage": 100.0
+        },
+        {
+            "table": "customers",
+            "column": "customer_city",
+            "total_records": 99441,
+            "complete_records": 99441,
+            "missing_records": 0,
+            "completeness_percentage": 100.0
+        },
+        {
+            "table": "customers",
+            "column": "customer_state",
+            "total_records": 99441,
+            "complete_records": 99441,
+            "missing_records": 0,
+            "completeness_percentage": 100.0
+        },
+        {
+            "table": "orders",
+            "column": "order_id",
+            "total_records": 99441,
+            "complete_records": 99441,
+            "missing_records": 0,
+            "completeness_percentage": 100.0
+        },
+        {
+            "table": "orders",
+            "column": "customer_id",
+            "total_records": 99441,
+            "complete_records": 99441,
+            "missing_records": 0,
+            "completeness_percentage": 100.0
+        },
+        {
+            "table": "orders",
+            "column": "order_status",
+            "total_records": 99441,
+            "complete_records": 99441,
+            "missing_records": 0,
+            "completeness_percentage": 100.0
+        },
+        {
+            "table": "orders",
+            "column": "order_purchase_timestamp",
+            "total_records": 99441,
+            "complete_records": 99441,
+            "missing_records": 0,
+            "completeness_percentage": 100.0
+        },
+        {
+            "table": "orders",
+            "column": "order_approved_at",
+            "total_records": 99441,
+            "complete_records": 99281,
+            "missing_records": 160,
+            "completeness_percentage": 99.84
+        },
+        {
+            "table": "orders",
+            "column": "order_delivered_carrier_date",
+            "total_records": 99441,
+            "complete_records": 97658,
+            "missing_records": 1783,
+            "completeness_percentage": 98.21
+        },
+        {
+            "table": "orders",
+            "column": "order_delivered_customer_date",
+            "total_records": 99441,
+            "complete_records": 96476,
+            "missing_records": 2965,
+            "completeness_percentage": 97.02
+        },
+        {
+            "table": "orders",
+            "column": "order_estimated_delivery_date",
+            "total_records": 99441,
+            "complete_records": 99441,
+            "missing_records": 0,
+            "completeness_percentage": 100.0
+        },
+        {
+            "table": "order_items",
+            "column": "order_id",
+            "total_records": 112650,
+            "complete_records": 112650,
+            "missing_records": 0,
+            "completeness_percentage": 100.0
+        },
+        {
+            "table": "order_items",
+            "column": "order_item_id",
+            "total_records": 112650,
+            "complete_records": 112650,
+            "missing_records": 0,
+            "completeness_percentage": 100.0
+        },
+        {
+            "table": "order_items",
+            "column": "product_id",
+            "total_records": 112650,
+            "complete_records": 112650,
+            "missing_records": 0,
+            "completeness_percentage": 100.0
+        },
+        {
+            "table": "order_items",
+            "column": "seller_id",
+            "total_records": 112650,
+            "complete_records": 112650,
+            "missing_records": 0,
+            "completeness_percentage": 100.0
+        },
+        {
+            "table": "order_items",
+            "column": "shipping_limit_date",
+            "total_records": 112650,
+            "complete_records": 112650,
+            "missing_records": 0,
+            "completeness_percentage": 100.0
+        },
+        {
+            "table": "order_items",
+            "column": "price",
+            "total_records": 112650,
+            "complete_records": 112650,
+            "missing_records": 0,
+            "completeness_percentage": 100.0
+        },
+        {
+            "table": "order_items",
+            "column": "freight_value",
+            "total_records": 112650,
+            "complete_records": 112650,
+            "missing_records": 0,
+            "completeness_percentage": 100.0
+        },
+        {
+            "table": "payments",
+            "column": "order_id",
+            "total_records": 103886,
+            "complete_records": 103886,
+            "missing_records": 0,
+            "completeness_percentage": 100.0
+        },
+        {
+            "table": "payments",
+            "column": "payment_sequential",
+            "total_records": 103886,
+            "complete_records": 103886,
+            "missing_records": 0,
+            "completeness_percentage": 100.0
+        },
+        {
+            "table": "payments",
+            "column": "payment_type",
+            "total_records": 103886,
+            "complete_records": 103886,
+            "missing_records": 0,
+            "completeness_percentage": 100.0
+        },
+        {
+            "table": "payments",
+            "column": "payment_installments",
+            "total_records": 103886,
+            "complete_records": 103886,
+            "missing_records": 0,
+            "completeness_percentage": 100.0
+        },
+        {
+            "table": "payments",
+            "column": "payment_value",
+            "total_records": 103886,
+            "complete_records": 103886,
+            "missing_records": 0,
+            "completeness_percentage": 100.0
+        },
+        {
+            "table": "reviews",
+            "column": "review_id",
+            "total_records": 99224,
+            "complete_records": 99224,
+            "missing_records": 0,
+            "completeness_percentage": 100.0
+        },
+        {
+            "table": "reviews",
+            "column": "order_id",
+            "total_records": 99224,
+            "complete_records": 99224,
+            "missing_records": 0,
+            "completeness_percentage": 100.0
+        },
+        {
+            "table": "reviews",
+            "column": "review_score",
+            "total_records": 99224,
+            "complete_records": 99224,
+            "missing_records": 0,
+            "completeness_percentage": 100.0
+        },
+        {
+            "table": "reviews",
+            "column": "review_comment_title",
+            "total_records": 99224,
+            "complete_records": 11568,
+            "missing_records": 87656,
+            "completeness_percentage": 11.66
+        },
+        {
+            "table": "reviews",
+            "column": "review_comment_message",
+            "total_records": 99224,
+            "complete_records": 40977,
+            "missing_records": 58247,
+            "completeness_percentage": 41.3
+        },
+        {
+            "table": "reviews",
+            "column": "review_creation_date",
+            "total_records": 99224,
+            "complete_records": 99224,
+            "missing_records": 0,
+            "completeness_percentage": 100.0
+        },
+        {
+            "table": "reviews",
+            "column": "review_answer_timestamp",
+            "total_records": 99224,
+            "complete_records": 99224,
+            "missing_records": 0,
+            "completeness_percentage": 100.0
+        },
+        {
+            "table": "products",
+            "column": "product_id",
+            "total_records": 32951,
+            "complete_records": 32951,
+            "missing_records": 0,
+            "completeness_percentage": 100.0
+        },
+        {
+            "table": "products",
+            "column": "product_category_name",
+            "total_records": 32951,
+            "complete_records": 32341,
+            "missing_records": 610,
+            "completeness_percentage": 98.15
+        },
+        {
+            "table": "products",
+            "column": "product_name_lenght",
+            "total_records": 32951,
+            "complete_records": 32341,
+            "missing_records": 610,
+            "completeness_percentage": 98.15
+        },
+        {
+            "table": "products",
+            "column": "product_description_lenght",
+            "total_records": 32951,
+            "complete_records": 32341,
+            "missing_records": 610,
+            "completeness_percentage": 98.15
+        },
+        {
+            "table": "products",
+            "column": "product_photos_qty",
+            "total_records": 32951,
+            "complete_records": 32341,
+            "missing_records": 610,
+            "completeness_percentage": 98.15
+        },
+        {
+            "table": "products",
+            "column": "product_weight_g",
+            "total_records": 32951,
+            "complete_records": 32949,
+            "missing_records": 2,
+            "completeness_percentage": 99.99
+        },
+        {
+            "table": "products",
+            "column": "product_length_cm",
+            "total_records": 32951,
+            "complete_records": 32949,
+            "missing_records": 2,
+            "completeness_percentage": 99.99
+        },
+        {
+            "table": "products",
+            "column": "product_height_cm",
+            "total_records": 32951,
+            "complete_records": 32949,
+            "missing_records": 2,
+            "completeness_percentage": 99.99
+        },
+        {
+            "table": "products",
+            "column": "product_width_cm",
+            "total_records": 32951,
+            "complete_records": 32949,
+            "missing_records": 2,
+            "completeness_percentage": 99.99
+        },
+        {
+            "table": "sellers",
+            "column": "seller_id",
+            "total_records": 3095,
+            "complete_records": 3095,
+            "missing_records": 0,
+            "completeness_percentage": 100.0
+        },
+        {
+            "table": "sellers",
+            "column": "seller_zip_code_prefix",
+            "total_records": 3095,
+            "complete_records": 3095,
+            "missing_records": 0,
+            "completeness_percentage": 100.0
+        },
+        {
+            "table": "sellers",
+            "column": "seller_city",
+            "total_records": 3095,
+            "complete_records": 3095,
+            "missing_records": 0,
+            "completeness_percentage": 100.0
+        },
+        {
+            "table": "sellers",
+            "column": "seller_state",
+            "total_records": 3095,
+            "complete_records": 3095,
+            "missing_records": 0,
+            "completeness_percentage": 100.0
+        },
+        {
+            "table": "category_translation",
+            "column": "product_category_name",
+            "total_records": 71,
+            "complete_records": 71,
+            "missing_records": 0,
+            "completeness_percentage": 100.0
+        },
+        {
+            "table": "category_translation",
+            "column": "product_category_name_english",
+            "total_records": 71,
+            "complete_records": 71,
+            "missing_records": 0,
+            "completeness_percentage": 100.0
+        }
+    ]
+}

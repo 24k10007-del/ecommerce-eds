@@ -1,0 +1,16 @@
+# Environment
+.venv/
+.venv-wsl/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Generated data layers
+data/bronze/
+data/silver/
+data/gold/
+
+# IDE
+.vscode/

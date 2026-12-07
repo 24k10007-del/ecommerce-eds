@@ -1,0 +1,286 @@
+customer_city,customer_state,customer_records,suggested_ibge_names
+piumhii,MG,28,piumhi
+santana do livramento,RS,20,sant ana do livramento
+bonfim paulista,SP,18,uniao paulista
+barra de sao joao,RJ,13,
+parati,RJ,13,paraty
+embu,SP,11,
+goitacazes,RJ,11,
+papucaia,RJ,10,sapucaia
+primavera,SP,9,
+arraial d'ajuda,BA,9,
+nucleo residencial pilar,BA,8,
+jacare,SP,8,jacarei
+bom jesus,GO,8,
+vila muriqui,RJ,7,
+santa isabel do para,PA,6,santa izabel do para | santa maria do para | santa luzia do para
+california da barra,RJ,6,
+santo amaro de campos,RJ,6,
+trancoso,BA,6,
+espigao do oeste,RO,6,espigao d oeste
+holambra ii,SP,5,holambra
+japuiba,RJ,5,
+quatro bocas,PA,5,
+colonia vitoria,PR,5,
+carajas,PA,4,anajas
+maristela,SP,4,marilia
+conservatoria,RJ,4,
+avelar,RJ,4,
+arace,ES,4,
+santanesia,RJ,4,
+taguatinga,DF,4,
+posto da mata,BA,4,
+itaipava,ES,4,
+anta,RJ,4,
+travessao,RJ,4,
+ipiabas,RJ,4,
+vila dos cabanos,PA,4,
+governador portela,RJ,4,
+extrema,RO,4,
+azurita,MG,3,
+arrozal,RJ,3,
+visconde de maua,RJ,3,
+acu,RN,3,macau
+sao luis do paraitinga,SP,3,sao luiz do paraitinga
+sucesso,CE,3,
+raposo,RJ,3,
+hidreletrica tucurui,PA,3,
+monte verde,MG,3,mato verde | mata verde
+maioba,MA,3,
+colonia castrolanda,PR,3,
+areia branca dos assis,PR,3,
+barra do tarrachil,BA,3,barra do rocha
+sao jose do turvo,RJ,3,sao jose de uba
+abrantes,BA,2,
+vila nelita,ES,2,vila velha
+santa cruz do prata,MG,2,santa cruz do escalvado | santa cruz de salinas
+rechan,SP,2,
+cachoeira do campo,MG,2,
+braco do rio,ES,2,
+santa rita do ibitipoca,MG,2,santa rita de ibitipoca | santa rita do itueto | santa rita do sapucai
+santa teresinha,BA,2,santa terezinha
+arembepe,BA,2,
+santo eduardo,RJ,2,
+sao thome das letras,MG,2,sao tome das letras
+werneck,RJ,2,
+vila nova,PR,2,
+perpetuo socorro,MG,2,
+catu de abrantes,BA,2,
+celina,ES,2,
+colonia jordaozinho,PR,2,
+porto trombetas,PA,2,
+monnerat,RJ,2,
+monte gordo,BA,2,
+domiciano ribeiro,GO,2,
+couto de magalhaes,TO,2,couto magalhaes
+nossa senhora do o,PE,2,
+nossa senhora de caravaggio,SC,2,
+espigao,SP,2,
+engenheiro passos,RJ,2,
+palmeirinha,PR,2,palmeira
+nossa senhora do remedio,SP,2,
+chaveslandia,MG,2,
+caraiba,PE,2,carnaiba | aracoiaba
+planaltina de goias,GO,2,palestina de goias | abadia de goias | petrolina de goias
+capao da porteira,RS,2,
+passa tres,RJ,2,
+guariroba,SP,2,guariba | guaira
+itamira,BA,2,itamaraju
+itaoca,ES,2,
+jacigua,ES,2,
+luizlandia do oeste,MG,2,
+glicerio,RJ,2,
+maracana,SC,2,maracaja
+guara,DF,2,
+irape,SP,2,
+ibiraja,BA,2,ibirapua | ibotirama | ibirataia
+itaguacu,GO,2,itaguaru | itaucu | itaguari
+itabatan,BA,2,
+tocos,RJ,2,
+aparecida de sao manuel,SP,2,
+antonio pereira,MG,2,
+alto alegre do iguacu,PR,2,sao pedro do iguacu
+alto alegre,PR,2,rancho alegre
+alexandra,PR,1,
+alexandrita,MG,1,
+alto sao joao,PR,1,sao joao
+amanari,CE,1,
+amparo da serra,MG,1,amparo do serra | santa rosa da serra
+andrequice,MG,1,
+angelo frechiani,ES,1,
+angustura,MG,1,
+anhandui,MS,1,
+antunes,MG,1,
+aparecida de monte alto,SP,1,aparecida d oeste
+tapinas,SP,1,campinas | itirapina
+tecainda,SP,1,
+termas de ibira,SP,1,
+tres irmaos,RJ,1,tres rios
+tuparece,MG,1,
+valao do barro,RJ,1,
+vargem alegre,RJ,1,
+vargem grande do soturno,ES,1,
+venda branca,SP,1,santa branca
+vermelho,MG,1,rio vermelho | vermelho novo
+ajapi,SP,1,
+humildes,BA,1,
+ibiajara,BA,1,ibitiara | ibicoara | ibicarai
+ibitioca,RJ,1,
+ibitira,BA,1,ibitiara | ibitita | ibotirama
+ibitiuva,SP,1,boituva | ibitinga
+ilha dos valadares,PR,1,
+ipiranga,RS,1,sapiranga
+itacurussa,RJ,1,
+itapage,CE,1,itapaje
+jacuipe,BA,1,jaguaripe
+jaguarembe,RJ,1,
+jamaica,SP,1,
+jamapara,RJ,1,
+jardim abc de goias,GO,1,bom jardim de goias
+jaua,BA,1,uaua
+lages,CE,1,milagres
+lagoa do mato,CE,1,
+lidice,RJ,1,
+luziapolis,AL,1,
+macuco de minas,MG,1,itau de minas | uniao de minas | patos de minas
+flores,CE,1,
+florinia,SP,1,florinea
+fonseca,MG,1,
+fragosos,SC,1,
+glaura,MG,1,planura
+guarapua,SP,1,parapua | guaruja | guara
+guassusse,CE,1,
+guinda,MG,1,
+major porto,MG,1,
+mariental,PR,1,marilena | maringa
+martinesia,MG,1,
+mendonca,MG,1,
+missi,CE,1,
+monte alverne,RS,1,
+monte bonito,RS,1,
+morada nova,PA,1,
+morro de sao paulo,BA,1,
+morro do ferro,MG,1,
+conceicao do formoso,MG,1,conceicao dos ouros | conceicao do para
+conrado,RJ,1,
+corrego do ouro,RJ,1,
+cuite velho,MG,1,
+desembargador otoni,MG,1,
+doce grande,PR,1,
+dourado,CE,1,
+engenheiro balduino,SP,1,
+estevao de araujo,MG,1,
+morro vermelho,MG,1,rio vermelho | ribeirao vermelho
+murucupi,PA,1,
+mussurepe,RJ,1,
+mutum parana,RO,1,
+novo brasil,ES,1,
+osvaldo kroeff,RS,1,
+pacotuba,ES,1,
+padre gonzales,RS,1,roque gonzales
+palmital de minas,MG,1,para de minas | itau de minas | patos de minas
+paraju,ES,1,
+pau d'arco,AL,1,
+pedra menina,MG,1,pedra bonita
+penedo,RJ,1,
+perola independente,PR,1,
+piacu,ES,1,
+piao,RJ,1,
+picarras,SC,1,icara
+pinheiros,SP,1,
+pinhotiba,MG,1,
+pirapo,PR,1,
+pitanga de estrada,PB,1,
+campo alegre de minas,MG,1,monte alegre de minas | carmopolis de minas
+carnaiba do sertao,BA,1,
+ceilandia,DF,1,
+central de santa helena,MG,1,
+cipo-guacu,SP,1,
+cocais,MG,1,
+conceicao da ibitipoca,MG,1,
+poco de pedra,RN,1,
+pocoes de paineiras,MG,1,
+polo petroquimico de triunfo,RS,1,
+ponto do marambaia,MG,1,
+portela,RJ,1,
+praia grande,ES,1,
+prudencio thomaz,MS,1,
+pureza,RJ,1,
+purilandia,RJ,1,
+quatituba,MG,1,juatuba
+queixada,MG,1,
+quilometro 14 do mutum,ES,1,
+quixada,PE,1,quixaba
+rainha do mar,RS,1,
+ravena,MG,1,
+ribeiro junqueira,MG,1,
+rio verde,PR,1,
+sacra familia do tingua,RJ,1,
+salobro,BA,1,
+sanga puita,MS,1,
+santa cruz do timbo,SC,1,
+santa isabel do rio preto,RJ,1,
+santa margarida,PR,1,santa mariana
+santa maria,DF,1,
+bataipora,MS,1,bataypora | itapora
+bemposta,RJ,1,
+boa esperanca,RJ,1,
+boa ventura,RJ,1,
+bom jesus do querendo,RJ,1,
+botelho,SP,1,
+brasopolis,MG,1,brazopolis | paraisopolis | bertopolis
+brejo bonito,MG,1,
+cachoeira do brumado,MG,1,cachoeira dourada
+caldas do jorro,BA,1,
+cambiasca,RJ,1,
+santa maria,RJ,1,
+santa rita da floresta,RJ,1,
+santana,PR,1,
+santana do capivari,MG,1,santana do paraiso | santana do jacare
+santana do sobrado,BA,1,
+santo antonio das queimadas,PE,1,
+santo antonio do canaa,ES,1,
+santo antonio do leverger,MT,1,santo antonio de leverger | santo antonio do leste
+santo antonio dos campos,MG,1,santo antonio do amparo | santo antonio do monte | santo antonio do grama
+sao benedito,MG,1,
+sao clemente,PR,1,
+sao domingos,MG,1,
+sao domingos,PE,1,
+sao francisco do humaita,MG,1,sao francisco do gloria | sao francisco de paula
+sao geraldo do baguari,MG,1,sao geraldo do baixio
+sao goncalo do rio das pedras,MG,1,sao goncalo do rio preto | sao goncalo do rio abaixo | sao goncalo do para
+sao joao de petropolis,ES,1,
+sao joao do paraiso,RJ,1,sao joao da barra
+sao joao do sobrado,ES,1,
+sao jorge do oeste,PR,1,sao jorge d oeste
+sao jose do ribeirao,RJ,1,
+sao mateus de minas,MG,1,sao vicente de minas | sao roque de minas | sao felix de minas
+sao miguel do cambui,PR,1,sao miguel do iguacu
+sao sebastiao da serra,SP,1,sao sebastiao da grama
+araguaia,ES,1,
+aribice,BA,1,
+bacaxa,RJ,1,
+baguari,MG,1,araguari
+bandeirantes d'oeste,SP,1,
+barao ataliba nogueira,SP,1,
+barao de juparana,RJ,1,
+sao sebastiao de campos,RJ,1,
+sao sebastiao do paraiba,RJ,1,sao sebastiao do alto
+sao vitor,MG,1,
+sapucaia,MG,1,
+sede alvorada,PR,1,
+serra bonita,MG,1,pedra bonita | serrania
+serra dos dourados,PR,1,
+silvano,MG,1,
+silveira carvalho,MG,1,
+siriji,PE,1,
+sobradinho,DF,1,
+taboquinhas,BA,1,
+taperuaba,CE,1,
+aguas claras,RS,1,
+vila pereira,MG,1,simao pereira
+vila reis,PR,1,
+agisse,SP,1,
+vitoria,PR,1,vitorino
+vitorinos,MG,1,
+adhemar de barros,PR,1,

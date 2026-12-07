@@ -1,0 +1,13 @@
+pandas
+pyarrow
+numpy
+requests
+SQLAlchemy
+psycopg[binary]
+python-dotenv
+streamlit
+plotly
+matplotlib
+seaborn
+PyMuPDF
+openpyxl

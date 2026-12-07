@@ -1,0 +1,286 @@
+city_key,state_key,customer_city,customer_state,customer_records,ibge_municipality_id,municipality_name,state_abbreviation,region_name,_merge,match_status
+piumhii,mg,piumhii,MG,28,,,,,left_only,UNMATCHED
+santana do livramento,rs,santana do livramento,RS,20,,,,,left_only,UNMATCHED
+bonfim paulista,sp,bonfim paulista,SP,18,,,,,left_only,UNMATCHED
+barra de sao joao,rj,barra de sao joao,RJ,13,,,,,left_only,UNMATCHED
+parati,rj,parati,RJ,13,,,,,left_only,UNMATCHED
+embu,sp,embu,SP,11,,,,,left_only,UNMATCHED
+goitacazes,rj,goitacazes,RJ,11,,,,,left_only,UNMATCHED
+papucaia,rj,papucaia,RJ,10,,,,,left_only,UNMATCHED
+primavera,sp,primavera,SP,9,,,,,left_only,UNMATCHED
+arraial d ajuda,ba,arraial d'ajuda,BA,9,,,,,left_only,UNMATCHED
+nucleo residencial pilar,ba,nucleo residencial pilar,BA,8,,,,,left_only,UNMATCHED
+jacare,sp,jacare,SP,8,,,,,left_only,UNMATCHED
+bom jesus,go,bom jesus,GO,8,,,,,left_only,UNMATCHED
+vila muriqui,rj,vila muriqui,RJ,7,,,,,left_only,UNMATCHED
+santa isabel do para,pa,santa isabel do para,PA,6,,,,,left_only,UNMATCHED
+california da barra,rj,california da barra,RJ,6,,,,,left_only,UNMATCHED
+santo amaro de campos,rj,santo amaro de campos,RJ,6,,,,,left_only,UNMATCHED
+trancoso,ba,trancoso,BA,6,,,,,left_only,UNMATCHED
+espigao do oeste,ro,espigao do oeste,RO,6,,,,,left_only,UNMATCHED
+holambra ii,sp,holambra ii,SP,5,,,,,left_only,UNMATCHED
+japuiba,rj,japuiba,RJ,5,,,,,left_only,UNMATCHED
+quatro bocas,pa,quatro bocas,PA,5,,,,,left_only,UNMATCHED
+colonia vitoria,pr,colonia vitoria,PR,5,,,,,left_only,UNMATCHED
+carajas,pa,carajas,PA,4,,,,,left_only,UNMATCHED
+maristela,sp,maristela,SP,4,,,,,left_only,UNMATCHED
+conservatoria,rj,conservatoria,RJ,4,,,,,left_only,UNMATCHED
+avelar,rj,avelar,RJ,4,,,,,left_only,UNMATCHED
+arace,es,arace,ES,4,,,,,left_only,UNMATCHED
+santanesia,rj,santanesia,RJ,4,,,,,left_only,UNMATCHED
+taguatinga,df,taguatinga,DF,4,,,,,left_only,UNMATCHED
+posto da mata,ba,posto da mata,BA,4,,,,,left_only,UNMATCHED
+itaipava,es,itaipava,ES,4,,,,,left_only,UNMATCHED
+anta,rj,anta,RJ,4,,,,,left_only,UNMATCHED
+travessao,rj,travessao,RJ,4,,,,,left_only,UNMATCHED
+ipiabas,rj,ipiabas,RJ,4,,,,,left_only,UNMATCHED
+vila dos cabanos,pa,vila dos cabanos,PA,4,,,,,left_only,UNMATCHED
+governador portela,rj,governador portela,RJ,4,,,,,left_only,UNMATCHED
+extrema,ro,extrema,RO,4,,,,,left_only,UNMATCHED
+azurita,mg,azurita,MG,3,,,,,left_only,UNMATCHED
+arrozal,rj,arrozal,RJ,3,,,,,left_only,UNMATCHED
+visconde de maua,rj,visconde de maua,RJ,3,,,,,left_only,UNMATCHED
+acu,rn,acu,RN,3,,,,,left_only,UNMATCHED
+sao luis do paraitinga,sp,sao luis do paraitinga,SP,3,,,,,left_only,UNMATCHED
+sucesso,ce,sucesso,CE,3,,,,,left_only,UNMATCHED
+raposo,rj,raposo,RJ,3,,,,,left_only,UNMATCHED
+hidreletrica tucurui,pa,hidreletrica tucurui,PA,3,,,,,left_only,UNMATCHED
+monte verde,mg,monte verde,MG,3,,,,,left_only,UNMATCHED
+maioba,ma,maioba,MA,3,,,,,left_only,UNMATCHED
+colonia castrolanda,pr,colonia castrolanda,PR,3,,,,,left_only,UNMATCHED
+areia branca dos assis,pr,areia branca dos assis,PR,3,,,,,left_only,UNMATCHED
+barra do tarrachil,ba,barra do tarrachil,BA,3,,,,,left_only,UNMATCHED
+sao jose do turvo,rj,sao jose do turvo,RJ,3,,,,,left_only,UNMATCHED
+abrantes,ba,abrantes,BA,2,,,,,left_only,UNMATCHED
+vila nelita,es,vila nelita,ES,2,,,,,left_only,UNMATCHED
+santa cruz do prata,mg,santa cruz do prata,MG,2,,,,,left_only,UNMATCHED
+rechan,sp,rechan,SP,2,,,,,left_only,UNMATCHED
+cachoeira do campo,mg,cachoeira do campo,MG,2,,,,,left_only,UNMATCHED
+braco do rio,es,braco do rio,ES,2,,,,,left_only,UNMATCHED
+santa rita do ibitipoca,mg,santa rita do ibitipoca,MG,2,,,,,left_only,UNMATCHED
+santa teresinha,ba,santa teresinha,BA,2,,,,,left_only,UNMATCHED
+arembepe,ba,arembepe,BA,2,,,,,left_only,UNMATCHED
+santo eduardo,rj,santo eduardo,RJ,2,,,,,left_only,UNMATCHED
+sao thome das letras,mg,sao thome das letras,MG,2,,,,,left_only,UNMATCHED
+werneck,rj,werneck,RJ,2,,,,,left_only,UNMATCHED
+vila nova,pr,vila nova,PR,2,,,,,left_only,UNMATCHED
+perpetuo socorro,mg,perpetuo socorro,MG,2,,,,,left_only,UNMATCHED
+catu de abrantes,ba,catu de abrantes,BA,2,,,,,left_only,UNMATCHED
+celina,es,celina,ES,2,,,,,left_only,UNMATCHED
+colonia jordaozinho,pr,colonia jordaozinho,PR,2,,,,,left_only,UNMATCHED
+porto trombetas,pa,porto trombetas,PA,2,,,,,left_only,UNMATCHED
+monnerat,rj,monnerat,RJ,2,,,,,left_only,UNMATCHED
+monte gordo,ba,monte gordo,BA,2,,,,,left_only,UNMATCHED
+domiciano ribeiro,go,domiciano ribeiro,GO,2,,,,,left_only,UNMATCHED
+couto de magalhaes,to,couto de magalhaes,TO,2,,,,,left_only,UNMATCHED
+nossa senhora do o,pe,nossa senhora do o,PE,2,,,,,left_only,UNMATCHED
+nossa senhora de caravaggio,sc,nossa senhora de caravaggio,SC,2,,,,,left_only,UNMATCHED
+espigao,sp,espigao,SP,2,,,,,left_only,UNMATCHED
+engenheiro passos,rj,engenheiro passos,RJ,2,,,,,left_only,UNMATCHED
+palmeirinha,pr,palmeirinha,PR,2,,,,,left_only,UNMATCHED
+nossa senhora do remedio,sp,nossa senhora do remedio,SP,2,,,,,left_only,UNMATCHED
+chaveslandia,mg,chaveslandia,MG,2,,,,,left_only,UNMATCHED
+caraiba,pe,caraiba,PE,2,,,,,left_only,UNMATCHED
+planaltina de goias,go,planaltina de goias,GO,2,,,,,left_only,UNMATCHED
+capao da porteira,rs,capao da porteira,RS,2,,,,,left_only,UNMATCHED
+passa tres,rj,passa tres,RJ,2,,,,,left_only,UNMATCHED
+guariroba,sp,guariroba,SP,2,,,,,left_only,UNMATCHED
+itamira,ba,itamira,BA,2,,,,,left_only,UNMATCHED
+itaoca,es,itaoca,ES,2,,,,,left_only,UNMATCHED
+jacigua,es,jacigua,ES,2,,,,,left_only,UNMATCHED
+luizlandia do oeste,mg,luizlandia do oeste,MG,2,,,,,left_only,UNMATCHED
+glicerio,rj,glicerio,RJ,2,,,,,left_only,UNMATCHED
+maracana,sc,maracana,SC,2,,,,,left_only,UNMATCHED
+guara,df,guara,DF,2,,,,,left_only,UNMATCHED
+irape,sp,irape,SP,2,,,,,left_only,UNMATCHED
+ibiraja,ba,ibiraja,BA,2,,,,,left_only,UNMATCHED
+itaguacu,go,itaguacu,GO,2,,,,,left_only,UNMATCHED
+itabatan,ba,itabatan,BA,2,,,,,left_only,UNMATCHED
+tocos,rj,tocos,RJ,2,,,,,left_only,UNMATCHED
+aparecida de sao manuel,sp,aparecida de sao manuel,SP,2,,,,,left_only,UNMATCHED
+antonio pereira,mg,antonio pereira,MG,2,,,,,left_only,UNMATCHED
+alto alegre do iguacu,pr,alto alegre do iguacu,PR,2,,,,,left_only,UNMATCHED
+alto alegre,pr,alto alegre,PR,2,,,,,left_only,UNMATCHED
+alexandra,pr,alexandra,PR,1,,,,,left_only,UNMATCHED
+alexandrita,mg,alexandrita,MG,1,,,,,left_only,UNMATCHED
+alto sao joao,pr,alto sao joao,PR,1,,,,,left_only,UNMATCHED
+amanari,ce,amanari,CE,1,,,,,left_only,UNMATCHED
+amparo da serra,mg,amparo da serra,MG,1,,,,,left_only,UNMATCHED
+andrequice,mg,andrequice,MG,1,,,,,left_only,UNMATCHED
+angelo frechiani,es,angelo frechiani,ES,1,,,,,left_only,UNMATCHED
+angustura,mg,angustura,MG,1,,,,,left_only,UNMATCHED
+anhandui,ms,anhandui,MS,1,,,,,left_only,UNMATCHED
+antunes,mg,antunes,MG,1,,,,,left_only,UNMATCHED
+aparecida de monte alto,sp,aparecida de monte alto,SP,1,,,,,left_only,UNMATCHED
+tapinas,sp,tapinas,SP,1,,,,,left_only,UNMATCHED
+tecainda,sp,tecainda,SP,1,,,,,left_only,UNMATCHED
+termas de ibira,sp,termas de ibira,SP,1,,,,,left_only,UNMATCHED
+tres irmaos,rj,tres irmaos,RJ,1,,,,,left_only,UNMATCHED
+tuparece,mg,tuparece,MG,1,,,,,left_only,UNMATCHED
+valao do barro,rj,valao do barro,RJ,1,,,,,left_only,UNMATCHED
+vargem alegre,rj,vargem alegre,RJ,1,,,,,left_only,UNMATCHED
+vargem grande do soturno,es,vargem grande do soturno,ES,1,,,,,left_only,UNMATCHED
+venda branca,sp,venda branca,SP,1,,,,,left_only,UNMATCHED
+vermelho,mg,vermelho,MG,1,,,,,left_only,UNMATCHED
+ajapi,sp,ajapi,SP,1,,,,,left_only,UNMATCHED
+humildes,ba,humildes,BA,1,,,,,left_only,UNMATCHED
+ibiajara,ba,ibiajara,BA,1,,,,,left_only,UNMATCHED
+ibitioca,rj,ibitioca,RJ,1,,,,,left_only,UNMATCHED
+ibitira,ba,ibitira,BA,1,,,,,left_only,UNMATCHED
+ibitiuva,sp,ibitiuva,SP,1,,,,,left_only,UNMATCHED
+ilha dos valadares,pr,ilha dos valadares,PR,1,,,,,left_only,UNMATCHED
+ipiranga,rs,ipiranga,RS,1,,,,,left_only,UNMATCHED
+itacurussa,rj,itacurussa,RJ,1,,,,,left_only,UNMATCHED
+itapage,ce,itapage,CE,1,,,,,left_only,UNMATCHED
+jacuipe,ba,jacuipe,BA,1,,,,,left_only,UNMATCHED
+jaguarembe,rj,jaguarembe,RJ,1,,,,,left_only,UNMATCHED
+jamaica,sp,jamaica,SP,1,,,,,left_only,UNMATCHED
+jamapara,rj,jamapara,RJ,1,,,,,left_only,UNMATCHED
+jardim abc de goias,go,jardim abc de goias,GO,1,,,,,left_only,UNMATCHED
+jaua,ba,jaua,BA,1,,,,,left_only,UNMATCHED
+lages,ce,lages,CE,1,,,,,left_only,UNMATCHED
+lagoa do mato,ce,lagoa do mato,CE,1,,,,,left_only,UNMATCHED
+lidice,rj,lidice,RJ,1,,,,,left_only,UNMATCHED
+luziapolis,al,luziapolis,AL,1,,,,,left_only,UNMATCHED
+macuco de minas,mg,macuco de minas,MG,1,,,,,left_only,UNMATCHED
+flores,ce,flores,CE,1,,,,,left_only,UNMATCHED
+florinia,sp,florinia,SP,1,,,,,left_only,UNMATCHED
+fonseca,mg,fonseca,MG,1,,,,,left_only,UNMATCHED
+fragosos,sc,fragosos,SC,1,,,,,left_only,UNMATCHED
+glaura,mg,glaura,MG,1,,,,,left_only,UNMATCHED
+guarapua,sp,guarapua,SP,1,,,,,left_only,UNMATCHED
+guassusse,ce,guassusse,CE,1,,,,,left_only,UNMATCHED
+guinda,mg,guinda,MG,1,,,,,left_only,UNMATCHED
+major porto,mg,major porto,MG,1,,,,,left_only,UNMATCHED
+mariental,pr,mariental,PR,1,,,,,left_only,UNMATCHED
+martinesia,mg,martinesia,MG,1,,,,,left_only,UNMATCHED
+mendonca,mg,mendonca,MG,1,,,,,left_only,UNMATCHED
+missi,ce,missi,CE,1,,,,,left_only,UNMATCHED
+monte alverne,rs,monte alverne,RS,1,,,,,left_only,UNMATCHED
+monte bonito,rs,monte bonito,RS,1,,,,,left_only,UNMATCHED
+morada nova,pa,morada nova,PA,1,,,,,left_only,UNMATCHED
+morro de sao paulo,ba,morro de sao paulo,BA,1,,,,,left_only,UNMATCHED
+morro do ferro,mg,morro do ferro,MG,1,,,,,left_only,UNMATCHED
+conceicao do formoso,mg,conceicao do formoso,MG,1,,,,,left_only,UNMATCHED
+conrado,rj,conrado,RJ,1,,,,,left_only,UNMATCHED
+corrego do ouro,rj,corrego do ouro,RJ,1,,,,,left_only,UNMATCHED
+cuite velho,mg,cuite velho,MG,1,,,,,left_only,UNMATCHED
+desembargador otoni,mg,desembargador otoni,MG,1,,,,,left_only,UNMATCHED
+doce grande,pr,doce grande,PR,1,,,,,left_only,UNMATCHED
+dourado,ce,dourado,CE,1,,,,,left_only,UNMATCHED
+engenheiro balduino,sp,engenheiro balduino,SP,1,,,,,left_only,UNMATCHED
+estevao de araujo,mg,estevao de araujo,MG,1,,,,,left_only,UNMATCHED
+morro vermelho,mg,morro vermelho,MG,1,,,,,left_only,UNMATCHED
+murucupi,pa,murucupi,PA,1,,,,,left_only,UNMATCHED
+mussurepe,rj,mussurepe,RJ,1,,,,,left_only,UNMATCHED
+mutum parana,ro,mutum parana,RO,1,,,,,left_only,UNMATCHED
+novo brasil,es,novo brasil,ES,1,,,,,left_only,UNMATCHED
+osvaldo kroeff,rs,osvaldo kroeff,RS,1,,,,,left_only,UNMATCHED
+pacotuba,es,pacotuba,ES,1,,,,,left_only,UNMATCHED
+padre gonzales,rs,padre gonzales,RS,1,,,,,left_only,UNMATCHED
+palmital de minas,mg,palmital de minas,MG,1,,,,,left_only,UNMATCHED
+paraju,es,paraju,ES,1,,,,,left_only,UNMATCHED
+pau d arco,al,pau d'arco,AL,1,,,,,left_only,UNMATCHED
+pedra menina,mg,pedra menina,MG,1,,,,,left_only,UNMATCHED
+penedo,rj,penedo,RJ,1,,,,,left_only,UNMATCHED
+perola independente,pr,perola independente,PR,1,,,,,left_only,UNMATCHED
+piacu,es,piacu,ES,1,,,,,left_only,UNMATCHED
+piao,rj,piao,RJ,1,,,,,left_only,UNMATCHED
+picarras,sc,picarras,SC,1,,,,,left_only,UNMATCHED
+pinheiros,sp,pinheiros,SP,1,,,,,left_only,UNMATCHED
+pinhotiba,mg,pinhotiba,MG,1,,,,,left_only,UNMATCHED
+pirapo,pr,pirapo,PR,1,,,,,left_only,UNMATCHED
+pitanga de estrada,pb,pitanga de estrada,PB,1,,,,,left_only,UNMATCHED
+campo alegre de minas,mg,campo alegre de minas,MG,1,,,,,left_only,UNMATCHED
+carnaiba do sertao,ba,carnaiba do sertao,BA,1,,,,,left_only,UNMATCHED
+ceilandia,df,ceilandia,DF,1,,,,,left_only,UNMATCHED
+central de santa helena,mg,central de santa helena,MG,1,,,,,left_only,UNMATCHED
+cipo guacu,sp,cipo-guacu,SP,1,,,,,left_only,UNMATCHED
+cocais,mg,cocais,MG,1,,,,,left_only,UNMATCHED
+conceicao da ibitipoca,mg,conceicao da ibitipoca,MG,1,,,,,left_only,UNMATCHED
+poco de pedra,rn,poco de pedra,RN,1,,,,,left_only,UNMATCHED
+pocoes de paineiras,mg,pocoes de paineiras,MG,1,,,,,left_only,UNMATCHED
+polo petroquimico de triunfo,rs,polo petroquimico de triunfo,RS,1,,,,,left_only,UNMATCHED
+ponto do marambaia,mg,ponto do marambaia,MG,1,,,,,left_only,UNMATCHED
+portela,rj,portela,RJ,1,,,,,left_only,UNMATCHED
+praia grande,es,praia grande,ES,1,,,,,left_only,UNMATCHED
+prudencio thomaz,ms,prudencio thomaz,MS,1,,,,,left_only,UNMATCHED
+pureza,rj,pureza,RJ,1,,,,,left_only,UNMATCHED
+purilandia,rj,purilandia,RJ,1,,,,,left_only,UNMATCHED
+quatituba,mg,quatituba,MG,1,,,,,left_only,UNMATCHED
+queixada,mg,queixada,MG,1,,,,,left_only,UNMATCHED
+quilometro 14 do mutum,es,quilometro 14 do mutum,ES,1,,,,,left_only,UNMATCHED
+quixada,pe,quixada,PE,1,,,,,left_only,UNMATCHED
+rainha do mar,rs,rainha do mar,RS,1,,,,,left_only,UNMATCHED
+ravena,mg,ravena,MG,1,,,,,left_only,UNMATCHED
+ribeiro junqueira,mg,ribeiro junqueira,MG,1,,,,,left_only,UNMATCHED
+rio verde,pr,rio verde,PR,1,,,,,left_only,UNMATCHED
+sacra familia do tingua,rj,sacra familia do tingua,RJ,1,,,,,left_only,UNMATCHED
+salobro,ba,salobro,BA,1,,,,,left_only,UNMATCHED
+sanga puita,ms,sanga puita,MS,1,,,,,left_only,UNMATCHED
+santa cruz do timbo,sc,santa cruz do timbo,SC,1,,,,,left_only,UNMATCHED
+santa isabel do rio preto,rj,santa isabel do rio preto,RJ,1,,,,,left_only,UNMATCHED
+santa margarida,pr,santa margarida,PR,1,,,,,left_only,UNMATCHED
+santa maria,df,santa maria,DF,1,,,,,left_only,UNMATCHED
+bataipora,ms,bataipora,MS,1,,,,,left_only,UNMATCHED
+bemposta,rj,bemposta,RJ,1,,,,,left_only,UNMATCHED
+boa esperanca,rj,boa esperanca,RJ,1,,,,,left_only,UNMATCHED
+boa ventura,rj,boa ventura,RJ,1,,,,,left_only,UNMATCHED
+bom jesus do querendo,rj,bom jesus do querendo,RJ,1,,,,,left_only,UNMATCHED
+botelho,sp,botelho,SP,1,,,,,left_only,UNMATCHED
+brasopolis,mg,brasopolis,MG,1,,,,,left_only,UNMATCHED
+brejo bonito,mg,brejo bonito,MG,1,,,,,left_only,UNMATCHED
+cachoeira do brumado,mg,cachoeira do brumado,MG,1,,,,,left_only,UNMATCHED
+caldas do jorro,ba,caldas do jorro,BA,1,,,,,left_only,UNMATCHED
+cambiasca,rj,cambiasca,RJ,1,,,,,left_only,UNMATCHED
+santa maria,rj,santa maria,RJ,1,,,,,left_only,UNMATCHED
+santa rita da floresta,rj,santa rita da floresta,RJ,1,,,,,left_only,UNMATCHED
+santana,pr,santana,PR,1,,,,,left_only,UNMATCHED
+santana do capivari,mg,santana do capivari,MG,1,,,,,left_only,UNMATCHED
+santana do sobrado,ba,santana do sobrado,BA,1,,,,,left_only,UNMATCHED
+santo antonio das queimadas,pe,santo antonio das queimadas,PE,1,,,,,left_only,UNMATCHED
+santo antonio do canaa,es,santo antonio do canaa,ES,1,,,,,left_only,UNMATCHED
+santo antonio do leverger,mt,santo antonio do leverger,MT,1,,,,,left_only,UNMATCHED
+santo antonio dos campos,mg,santo antonio dos campos,MG,1,,,,,left_only,UNMATCHED
+sao benedito,mg,sao benedito,MG,1,,,,,left_only,UNMATCHED
+sao clemente,pr,sao clemente,PR,1,,,,,left_only,UNMATCHED
+sao domingos,mg,sao domingos,MG,1,,,,,left_only,UNMATCHED
+sao domingos,pe,sao domingos,PE,1,,,,,left_only,UNMATCHED
+sao francisco do humaita,mg,sao francisco do humaita,MG,1,,,,,left_only,UNMATCHED
+sao geraldo do baguari,mg,sao geraldo do baguari,MG,1,,,,,left_only,UNMATCHED
+sao goncalo do rio das pedras,mg,sao goncalo do rio das pedras,MG,1,,,,,left_only,UNMATCHED
+sao joao de petropolis,es,sao joao de petropolis,ES,1,,,,,left_only,UNMATCHED
+sao joao do paraiso,rj,sao joao do paraiso,RJ,1,,,,,left_only,UNMATCHED
+sao joao do sobrado,es,sao joao do sobrado,ES,1,,,,,left_only,UNMATCHED
+sao jorge do oeste,pr,sao jorge do oeste,PR,1,,,,,left_only,UNMATCHED
+sao jose do ribeirao,rj,sao jose do ribeirao,RJ,1,,,,,left_only,UNMATCHED
+sao mateus de minas,mg,sao mateus de minas,MG,1,,,,,left_only,UNMATCHED
+sao miguel do cambui,pr,sao miguel do cambui,PR,1,,,,,left_only,UNMATCHED
+sao sebastiao da serra,sp,sao sebastiao da serra,SP,1,,,,,left_only,UNMATCHED
+araguaia,es,araguaia,ES,1,,,,,left_only,UNMATCHED
+aribice,ba,aribice,BA,1,,,,,left_only,UNMATCHED
+bacaxa,rj,bacaxa,RJ,1,,,,,left_only,UNMATCHED
+baguari,mg,baguari,MG,1,,,,,left_only,UNMATCHED
+bandeirantes d oeste,sp,bandeirantes d'oeste,SP,1,,,,,left_only,UNMATCHED
+barao ataliba nogueira,sp,barao ataliba nogueira,SP,1,,,,,left_only,UNMATCHED
+barao de juparana,rj,barao de juparana,RJ,1,,,,,left_only,UNMATCHED
+sao sebastiao de campos,rj,sao sebastiao de campos,RJ,1,,,,,left_only,UNMATCHED
+sao sebastiao do paraiba,rj,sao sebastiao do paraiba,RJ,1,,,,,left_only,UNMATCHED
+sao vitor,mg,sao vitor,MG,1,,,,,left_only,UNMATCHED
+sapucaia,mg,sapucaia,MG,1,,,,,left_only,UNMATCHED
+sede alvorada,pr,sede alvorada,PR,1,,,,,left_only,UNMATCHED
+serra bonita,mg,serra bonita,MG,1,,,,,left_only,UNMATCHED
+serra dos dourados,pr,serra dos dourados,PR,1,,,,,left_only,UNMATCHED
+silvano,mg,silvano,MG,1,,,,,left_only,UNMATCHED
+silveira carvalho,mg,silveira carvalho,MG,1,,,,,left_only,UNMATCHED
+siriji,pe,siriji,PE,1,,,,,left_only,UNMATCHED
+sobradinho,df,sobradinho,DF,1,,,,,left_only,UNMATCHED
+taboquinhas,ba,taboquinhas,BA,1,,,,,left_only,UNMATCHED
+taperuaba,ce,taperuaba,CE,1,,,,,left_only,UNMATCHED
+aguas claras,rs,aguas claras,RS,1,,,,,left_only,UNMATCHED
+vila pereira,mg,vila pereira,MG,1,,,,,left_only,UNMATCHED
+vila reis,pr,vila reis,PR,1,,,,,left_only,UNMATCHED
+agisse,sp,agisse,SP,1,,,,,left_only,UNMATCHED
+vitoria,pr,vitoria,PR,1,,,,,left_only,UNMATCHED
+vitorinos,mg,vitorinos,MG,1,,,,,left_only,UNMATCHED
+adhemar de barros,pr,adhemar de barros,PR,1,,,,,left_only,UNMATCHED

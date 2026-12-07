@@ -1,0 +1,9 @@
+table,total_columns,total_records,total_missing,average_completeness
+category_translation,2,71,0,100.0
+customers,5,99441,0,100.0
+order_items,7,112650,0,100.0
+orders,8,99441,4908,99.38
+payments,5,103886,0,100.0
+products,9,32951,2448,99.17
+reviews,7,99224,145903,78.99
+sellers,4,3095,0,100.0

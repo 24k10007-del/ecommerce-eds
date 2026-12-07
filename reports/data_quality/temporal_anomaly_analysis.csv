@@ -1,0 +1,4 @@
+anomaly,records,average_difference_hours,maximum_difference_hours
+Carrier before purchase,166,26.039477911646593,4109.098055555555
+Customer delivery before carrier,23,78.45513285024154,386.30805555555554
+Delivered missing customer delivery date,8,,
